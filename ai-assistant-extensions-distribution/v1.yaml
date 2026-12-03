@@ -306,11 +306,16 @@ assistants:
   devin:
     display-name: Devin for Terminal
     if:
-      dir-exists: ~/.config/devin
+      dir-exists:
+        windows: ${APPDATA}/devin
+        linux: ~/.config/devin
+        darwin: ~/.config/devin
     targets:
       - content-type: skills
         target-dirs:
-          - ~/.config/devin/skills
+          - windows: ${APPDATA}/devin/skills
+            linux: ~/.config/devin/skills
+            darwin: ~/.config/devin/skills
 
   droid:
     display-name: Droid
