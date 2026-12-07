@@ -1,0 +1,6 @@
+{
+  "name": "OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip",
+  "downloadUrl": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip",
+  "rsa_sha256": "JHzAy94sPkeGaCvm+I/YXI/GyWJXNqaj/4QzXloRAudynmFHlW6IhuYSUg0DqvmYWCkEkCcegA/BbwvTF9NRC64UUZYRZf0CnDEwrMslDk9eizi+H9EGcyYUCyYTqYxkpON9r70LVJIk7NHiSJdh3Uh6+VgxwnxkJtWxEGC6iuOLtanWyqqgRIwfmpEunu9Buo29oCgxRD0rCSEa9ZcRZglp5pn9meLzwMLimbOR6h1xPPF0by0LD9dhSbASwGxVcAX+YD65d2TV5FgsERaT5QVop1TU0Q0JU5PjtDT9YYYPWfEmaBR8FHhv2lcFmfh9tjSLECWLRruPZWafyOTT2w==",
+  "sha256": "030d00896d3f2c1078e9f7e958b8e5c98c3334d3f4c50276fced97f43e65db19"
+}

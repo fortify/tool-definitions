@@ -1,0 +1,6 @@
+{
+  "name": "OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip",
+  "downloadUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip",
+  "rsa_sha256": "S44eo28Xq3KK+2ohM9X1d/4dMf2gZwJ+amVPEC/ToWv5Wyv8Myq7HU6lpWxpGj46IrLDH8JtrWLYPsd9twm3zsCQVKni+uQFLeRUBadl0LZ2aODCI4D9cfWKxcNSVeniiGQ/qJvDIMrGXFrs+gowdDfRs6nPypTAjhiDjeiJNwKKQh40qgLpUhX87Z1U2d4qgVMViarxiTIXuk2kuHAByY/2XBME5jBojCDtlmK10MFTLvjJHxWYPSOpQnkIwfk7qalrg5HhHSGXeg1+jROcSV46Aaegtxu//zPQjWR52n01E6/FvJ6qErJNpyYuOTSuWsUPQ0p+23EYI4wUQxcVpQ==",
+  "sha256": "24c1162da5716dc261a57544a9a97ab302f5b3bd425ebea68769a39a29af3efe"
+}

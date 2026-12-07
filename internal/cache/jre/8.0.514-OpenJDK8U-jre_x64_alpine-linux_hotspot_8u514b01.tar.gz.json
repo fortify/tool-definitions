@@ -1,0 +1,6 @@
+{
+  "name": "OpenJDK8U-jre_x64_alpine-linux_hotspot_8u514b01.tar.gz",
+  "downloadUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_alpine-linux_hotspot_8u514b01.tar.gz",
+  "rsa_sha256": "id3ZiFZt3KEmEVRY6uNbR/qv16t0oLKllURJaRJ6qpF60devlMGmpMT8d868n4HGi6mHVF043AZFeFT0K1luHWR+dAzd+xu+vyEpUCxyZa3dsAbNzFCGgTma93u5YkUQCyDPTi6x/4cRhK2RWg8jDYOjWULv0dhTjpeK+qF+tKJwq9ndK02WFjTUDai+7s8mdoqta7Ag1kfg6nqqO5h2JTz2q6lrvlQlH+RPcqwcc6hADlCZGaCqQN2AceUp4Cdg6ClO/3zws6joILFl7R/leDO1oc3Si6iglQ8PHcV4U50Zdex6P/54u+YL3F4lXSQOCHv0Hb+crZzjxx5WWr/ICA==",
+  "sha256": "85338c0a957a6865e3c13d7b7a2181fc21c90193d3828f42bf38988b8dff9e75"
+}

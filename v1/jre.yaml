@@ -80,10 +80,10 @@ versions:
         downloadUrl: https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jre_aarch64_mac_hotspot_11.0.33.1_1.tar.gz
         rsa_sha256: pfJWssDDNnSaMpRQh34Rr4cd/lT1/+Oh5VJODJ44b38rn0wzqv78mtmVqrJfT0xUFkSSHYE92B1cuBVpUma3lzw8hdTYTjQLvv7pTqtlP40md16dm7GvLqXvGG5DpIdPEl21Nc0PWn8DKiSpcMDUSF97wfI0V5MIjE+cfkO83PNYQjpRmH4zYqVmx8IjLBgsGwfD90okqnVwCZ8/+lBvPRgEfztHjpUewOm6f/dUQQmvnFj1mL/0XNpcfArSrQJL/uc6pLi2wpWa/JVTH3HQXs5Fqy1upvAAKHRw0BWJ+9ndpBPD1e28GaA/v7XISqzfRjPY8ohINiDsmBByRSgG1A==
       windows/x64:
-        name: OpenJDK11U-jre_x64_windows_hotspot_11.0.33_10.zip
-        downloadUrl: https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33%2B10/OpenJDK11U-jre_x64_windows_hotspot_11.0.33_10.zip
-        rsa_sha256: gEo/NCMiOUb1c8CmA8JziYpCHo//6xyPxPcdCX1fLarsw+myhBjh34LO8AO6HxwwcvXktboBQhKlybsB6EgwAbox259lnDC0G6lKA1847OsZkAr6vozMB7NL1E4vKM/PO57k0ROwD4b7JVhBE84DYOmqfXs12TvRnSy9I4G5iHiwLPtXCrXTo+VDhj8iCFmLV4zfI3pCr9tBcTvKrwu7UAEmvpmQaFFd5uC2enL62YgrdwhOPq07/7PGD2/qOBR3nfgsJTOUXx1xnc2tBKgzG/NqhNWgMu1IGo+5M7v16mGhU3nR/EQvzF+X+G2GXk63qyxF0ihmW+AsIAFqziQ0qw==
-  - version: 8.0.512
+        name: OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip
+        downloadUrl: https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip
+        rsa_sha256: JHzAy94sPkeGaCvm+I/YXI/GyWJXNqaj/4QzXloRAudynmFHlW6IhuYSUg0DqvmYWCkEkCcegA/BbwvTF9NRC64UUZYRZf0CnDEwrMslDk9eizi+H9EGcyYUCyYTqYxkpON9r70LVJIk7NHiSJdh3Uh6+VgxwnxkJtWxEGC6iuOLtanWyqqgRIwfmpEunu9Buo29oCgxRD0rCSEa9ZcRZglp5pn9meLzwMLimbOR6h1xPPF0by0LD9dhSbASwGxVcAX+YD65d2TV5FgsERaT5QVop1TU0Q0JU5PjtDT9YYYPWfEmaBR8FHhv2lcFmfh9tjSLECWLRruPZWafyOTT2w==
+  - version: 8.0.514
     aliases:
       - "8"
       - "8.0"
@@ -94,14 +94,14 @@ versions:
         downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_linux_hotspot_8u514b01.tar.gz
         rsa_sha256: XS1KZ+Ik0F7bvaDGjj9GR8glJ31CWUIEXngQd8UMYYjWzAEXH9d5pSCJqBrZlbjYxXP/+WcZlV9F2yzblkn84VvCZTc6Qi9OtP1C55jbP04gz7eb9KTgE9OkshSLVpEXRYGm991gUrwAambpGZIf+0ochLWpK8DTVodpjAR1Kdl2itpw4QobGqbipal9RlmXedtNzeahsjzJZSweKnhsXzJhdcBlMDScxhw5ZfmvsUohMC53/3KFzVjLvvTORxKrzuqcUa4Ewfap2j/zwhRC3cy4cPHaSG/feJhV22kFprI2nnIeTRnMYOwzOSqLt/4tShe5OihD/4OHW33jTM1bTQ==
       linux-musl/x64:
-        name: OpenJDK8U-jre_x64_alpine-linux_hotspot_8u512b09.tar.gz
-        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_alpine-linux_hotspot_8u512b09.tar.gz
-        rsa_sha256: hcK0ZLpWK3KMr/0+eOwTxfOLrkR37lS5GmNOkXAQg2gHTZq2oX2a3OPscnJ0swIKih/DCN7/ZjHVWFAZHElfbkmHiMpA049WLDdavrrQavtDXPFGQufOMlKmBq2If9R+q19Eyy1YAJm2DVcRAdufi1RabJ4dIip/RBd1o1IK1xYwsh4M+pxvQsIM6JsYep2ajNRrKjr8yEijk50AZ1uViG2vRXqD7Km6JFqoXk/mTQc/m/oKKptNSdkUifqHVgqiYwKUG4VPSMsN3IEGRQzVdsFsPnXZivp6Oiaclxgku4mWCHUIipKME4GgLdretf1AfXjlJ0Paaz/1Rek6vAqS2A==
+        name: OpenJDK8U-jre_x64_alpine-linux_hotspot_8u514b01.tar.gz
+        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_alpine-linux_hotspot_8u514b01.tar.gz
+        rsa_sha256: id3ZiFZt3KEmEVRY6uNbR/qv16t0oLKllURJaRJ6qpF60devlMGmpMT8d868n4HGi6mHVF043AZFeFT0K1luHWR+dAzd+xu+vyEpUCxyZa3dsAbNzFCGgTma93u5YkUQCyDPTi6x/4cRhK2RWg8jDYOjWULv0dhTjpeK+qF+tKJwq9ndK02WFjTUDai+7s8mdoqta7Ag1kfg6nqqO5h2JTz2q6lrvlQlH+RPcqwcc6hADlCZGaCqQN2AceUp4Cdg6ClO/3zws6joILFl7R/leDO1oc3Si6iglQ8PHcV4U50Zdex6P/54u+YL3F4lXSQOCHv0Hb+crZzjxx5WWr/ICA==
       linux/arm64:
-        name: OpenJDK8U-jre_aarch64_linux_hotspot_8u512b09.tar.gz
-        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_aarch64_linux_hotspot_8u512b09.tar.gz
-        rsa_sha256: BGWVTNakLEe94dMJlxYhqJWY9wMJaWMIAQko8IN7lEdu++Tq44/FBoBA2c4bTYVxfNrtKNn1kEREyCroebe2wE8BgRjs+7uLidjSeMwWvc8nNe2pfzyY9hg/q6hwR+ysCWROgqsv9qWD3p/265RkaJYSoXzAuKLtL+b0TFwaZHrpDN3zQxTVe2tfk/ZJCj99WsaSLhBfC7SWa2felgUduDvIDKc6F/7AXV8EUhPnJgJqca40Qw1IeP3rgzmcdzcimsiUWPNAThT2ENKTTNzSq7c9V4rjs0wzvw6FHYAgPkInKlc7h9hV0OfJnHkReY9l7zLaLQopu2jYscPby9s4Ng==
+        name: OpenJDK8U-jre_aarch64_linux_hotspot_8u514b01.tar.gz
+        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_aarch64_linux_hotspot_8u514b01.tar.gz
+        rsa_sha256: NkzTRChUkwP7xzfQg2Iw9qSiLW5xjJXb+GkJ9G/00u8nor+HxlziYTJpb39N7PAwdP/mKVKSjVWqw9rL9hO6cFi0Kssm2N72txSWEGGbrRJeasq/FX/izLprPn93l1i/xO3AhJnDLKAp6Oegov4ZReO43M0DHZIW4+Tr7VDfVWErzBfh7fidZ0MRz2ezySNqc6O1HJFUlWun8yztCDHND/9hqIgXRFrVbORcZX4G4+QcawUhAbgcMvAf2ghbfJOskNPqzeebcU6jjdCG/+RTK/AFpn21mP1JMyBLqwH6fyQIurJ8X95ZLoOSt9EvjDq8Tc8mffs9pZtqv+imZenXog==
       windows/x64:
-        name: OpenJDK8U-jre_x64_windows_hotspot_8u512b09.zip
-        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_windows_hotspot_8u512b09.zip
-        rsa_sha256: fXgq3Wd2/Meb7TKQdOFVRuXTVxlFgW6OXHRfGHJ+dhxPAWZnOu4wlLzL+6j2pvebTVdbTyiNKNeopdYSB22i4r2p6SdPkL/nk3ozMVmiiH6ElvttN1ffFh1n3zDL8/j7ZfUwnhL4vnWV/LCOWmkZyONGXHn4Ym4HkE/Ild7Af7sX1T7FA33X/JhSnZcHnq6JRn0XeXKmERbaJ7Y9xFK4L5bLbRvCyiSbwmD9VfNU6LIqJzzD7qN3xuu3QMAtgqaICEyryoJ9u/j9HNpFaD771p4PMLf+LWnI6QgF9cWC+GQOAb3GJIEp5+vGnf9wK1KD5gVLDEpCwUFqcT/Fk9EWmw==
+        name: OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip
+        downloadUrl: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip
+        rsa_sha256: S44eo28Xq3KK+2ohM9X1d/4dMf2gZwJ+amVPEC/ToWv5Wyv8Myq7HU6lpWxpGj46IrLDH8JtrWLYPsd9twm3zsCQVKni+uQFLeRUBadl0LZ2aODCI4D9cfWKxcNSVeniiGQ/qJvDIMrGXFrs+gowdDfRs6nPypTAjhiDjeiJNwKKQh40qgLpUhX87Z1U2d4qgVMViarxiTIXuk2kuHAByY/2XBME5jBojCDtlmK10MFTLvjJHxWYPSOpQnkIwfk7qalrg5HhHSGXeg1+jROcSV46Aaegtxu//zPQjWR52n01E6/FvJ6qErJNpyYuOTSuWsUPQ0p+23EYI4wUQxcVpQ==
