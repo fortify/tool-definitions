@@ -201,3 +201,11 @@ versions:
         name: FortifyBugTrackerUtility-3.0-dist.zip
         downloadUrl: https://github.com/fortify-ps/FortifyBugTrackerUtility/releases/download/3.0/FortifyBugTrackerUtility-3.0-dist.zip
         rsa_sha256: fx8OqLz39S7FW4OKhqTtDf2C7jWA6/aRDhT23+3vhpbGP9pqeODhk58Y0gzvcSGzC9uYeqIEZAeva6FJhWkXg5wCePfX9mkztExfdVK+tJ+FgvpUZWWf9tPcnp18ENKBSZiGwiffSZuyey+6DbqejlsFyZhxqkmk5ZDGsjIhLrOFZ7SY1fqhrdwzOYKIxX8R/3NwftINJAnXjBiKsqOrx4OUZklP7mVGmOIDmeIStq40JufEzvXzyxMf7R9ETjKHAKF/A/BDSLojeM26Jpo5QRbB2G1LZJ92Jl67eC2lj6KExPI601iRhdjI9e/5vdB04dzxUgl0klhpc/5p9l/e6g==
+  - version: 4.15.0
+    aliases: []
+    stable: false
+    binaries:
+      java:
+        name: FortifyBugTrackerUtility-4.15-dist.zip
+        downloadUrl: https://github.com/fortify-ps/FortifyBugTrackerUtility/releases/download/4.15/FortifyBugTrackerUtility-4.15-dist.zip
+        rsa_sha256: qeG7BluGr5jA9VV4Puzm5yungJZgpxMPxtH80hCi/sKRcScLriWyWpvNi+7gOy1jFhfHcAyqT07WSpmnVJnQW3xleISSY02dFC1M9S4QrZgyHGwV+mfLVS72Wdlc2ZzEQC4CmFNQvvTa8nQglbleR1FVWzMr1tYPd2x9DXClNSIgf1eMTU3ZVmrrKLfvenOn/oyJ2/ZRRAiZRD33eTPhtzoQjygNk3PovtgIJzoq2pm9sqf+jT8j33sX8HHUG7rDWJImlywYTMsDLWD4id2TudsudCqrXlz62UlRkaTcq6JkJOMW0RQHx7W7rM8to/MECKrnI/HHv3uH7/4lFbl8fA==
