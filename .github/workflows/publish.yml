@@ -243,7 +243,9 @@ jobs:
         tagMappings: ${{ toJSON(fromJSON(toJSON(matrix)).tagMappings) }}
         extraVersionProperties: ${{ toJSON(fromJSON(toJSON(matrix)).extraVersionProperties) }}
         extraAliases: ${{ toJSON(fromJSON(toJSON(matrix)).extraAliases) }}
-    - uses: fortify/shared-github/actions/3rdparty/stefanzweifel/git-auto-commit-action/v7@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
+    - name: Commit generated changes
+      if: github.ref == 'refs/heads/main'
+      uses: fortify/shared-github/actions/3rdparty/stefanzweifel/git-auto-commit-action/v7@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
       with:
         commit_message: "chore: Update cache & tool definitions"
 
