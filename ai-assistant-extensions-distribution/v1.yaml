@@ -306,11 +306,16 @@ assistants:
   devin:
     display-name: Devin for Terminal
     if:
-      dir-exists: ~/.config/devin
+      dir-exists: 
+        windows: ${APPDATA}/devin
+        linux: ~/.config/devin
+        darwin: ~/.config/devin
     targets:
       - content-type: skills
         target-dirs:
-          - ~/.config/devin/skills
+          - windows: ${APPDATA}/devin/skills
+            linux: ~/.config/devin/skills
+            darwin: ~/.config/devin/skills
 
   droid:
     display-name: Droid
@@ -778,3 +783,20 @@ assistants:
       - content-type: skills
         target-dirs:
           - ~/.agents/skills
+
+  eclipse-theia:
+    display-name: Eclipse Theia IDE
+    if:
+      dir-exists:
+        windows: ${USERPROFILE}/.theia-ide
+        linux: ~/.theia-ide
+        darwin: ~/.theia-ide
+    targets:
+      - content-type: skills
+        target-dirs:
+          - windows: ${USERPROFILE}/.theia-ide/skills
+            linux: ~/.theia-ide/skills
+            darwin: ~/.theia-ide/skills
+          - windows: ${USERPROFILE}/.agents/skills
+            linux: ~/.agents/skills
+            darwin: ~/.agents/skills
