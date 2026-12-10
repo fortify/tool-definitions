@@ -1,10 +1,34 @@
 schema_version: "1.1"
 versions:
-  - version: 3.31.0
+  - version: 3.31.1
     aliases:
       - latest
       - "3"
       - "3.31"
+    stable: true
+    binaries:
+      linux/arm64:
+        name: fcli-linux-arm64.tgz
+        downloadUrl: https://github.com/fortify/fcli/releases/download/v3.31.1/fcli-linux-arm64.tgz
+        rsa_sha256: Bki2LeZEGn7rWzWrIz+FKuLz4udeh+yVHggET07rxkkE0O3aiRE4U924Rx249itaNvRh4DszT8hZapM/TXT2BTcLdU7o1FzXGOjmJITZItM08dLbPUqYlpuz/7dwWozM/sMcx7L263fIZmdGip1yap4U3D1hx/4Q6EClu+Jt1IDXn4UePxjVZ1YUChjkUPPDto6dLvqvqV/gKe/MqsswMomftvLU+Et/We6dXvSiql3+ZX2dBTcZvmTEa69a9WfC2b61XYqCaLn3VYHNi8Izv9SJr8PsuwmUMhzcyN4/PgVMKfN7jCmv4YipKAQEqKxZwgoCYKPceIUqkI0MyWm82g==
+      linux/x64:
+        name: fcli-linux.tgz
+        downloadUrl: https://github.com/fortify/fcli/releases/download/v3.31.1/fcli-linux.tgz
+        rsa_sha256: L0L+RcaF9AwVGcgn2+ys3u0T8H44cTvE0XN8id0FMsEgwBZq+XP3iDi3DiI1KxLCbxGycfdeKZXewhsucjKlvTbEz1w3eynHD0U9/lY+vkn40mv94NcdvBULzyRONPDlsMtDEh7+/ie4pH+wJH4xN6JHvIbMRz1BElF1HeVg+dWKCtnSF26OXzgykIBKCQi4nVLAwCrIMvt2LuGb9t0juGIMIcScRzufyXvtdUNxs6DWIZDOVFjr7uSsG57xpYxBI9Q5h1XOL1bSn/VT2fOxoPowd96aFPyZVcodg9BfdPNUT7S7JqEeJRGDl9udzjTjJrzDIEDnbwlZqsvxrI81hA==
+      darwin/arm64:
+        name: fcli-mac.tgz
+        downloadUrl: https://github.com/fortify/fcli/releases/download/v3.31.1/fcli-mac.tgz
+        rsa_sha256: g4Ozl36XeovfeUObiQdUex2IGiaC6/1rceOV2Vak73x/HnlkMnDZBOEOYlClUyJCeiCOYp2uBN9q2ib3dRZpZRZveTbWdcv7bMaODn3VXq+VeEoS3/wg5RsznACtdCV15aA3HtV9/QGmMoJs5MSAQrCf8h+FnsPQcXo+m0+I91sLw13hQByJz1acIZapnmMVwbg1D9F4+SEYRDnLPrFRmyNLMJylJ3s9MdSZFqae3aV7wWMBIBLAyXmolO6DNUH0WqeTb89g4t7qvVBSD1ktBYgcqSHlKGLsqW8Q0g7hhIZlEiRKtTSyc7wHLuFAC5Gn/i7Ng/IpNLgtegv8rzUvbQ==
+      windows/x64:
+        name: fcli-windows.zip
+        downloadUrl: https://github.com/fortify/fcli/releases/download/v3.31.1/fcli-windows.zip
+        rsa_sha256: o/X/1hZ6Qj+y33avQJ7n/D3jeA0xcvjQJ+wTcuwtwQ6S46sJITHw6Ygdo9adFdVroLdIl4xwmnLSMPbjrssq5u3SweVdIMyffR1WM0vijZPxDNzSOaOpGLqbCzhGzJsPgLImvEZROiMsB2wYEvTqFAxW/hVUxRoCZqqAqDPXn5i4NkHWDaFrJ4LzZy7FyLMM2GwqoNiKV8XN0svEKr43se3kz0pVSs1pG8gZdtEpoMN8SVFsFCX2b4V/ACnajf2pvtu3+zRD07/NsMxS3bccROtLJe61fKThOWlXiahmZl5jQYZ8MEjc0dn+yx/HMoZ3SvtrnsGXodQ5W1PKVexhug==
+      java:
+        name: fcli.jar
+        downloadUrl: https://github.com/fortify/fcli/releases/download/v3.31.1/fcli.jar
+        rsa_sha256: bOoBlMBdcUL2zGkJvcI4ugFC18a0csAn9jHtERm2VWU3DbYNY2Dv2lh2ljp+bVixxsNUqSzhgzsDKFHyJoe+SaeLcol7ORK/5CzM9YS8NxmAdLn0/0sDla2g42GVN9eYY1uSJ1moArJGYoLFIAkrejCjXPRND54CsvRUsP4ERSIAglMQYoL0anE2mK3P88pdQZICZfrsLT1gQTThvCYMiaPM6u01KT9Ro3lfOJrtqARKMiF82yaHQmp1mwMGKdP3r9ddg760YxH7P5/6X/M5kzqV/21IjwpuiDAN7TowkMhPHVIJy5nu0pTZ6F4C1swodWcV/sL5/XOs/1pPOwgd1Q==
+  - version: 3.31.0
+    aliases: []
     stable: true
     binaries:
       linux/arm64:
