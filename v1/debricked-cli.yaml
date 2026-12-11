@@ -1,10 +1,46 @@
 schema_version: "1.1"
 versions:
-  - version: 26.4.2
+  - version: 26.4.3
     aliases:
       - latest
       - "26"
       - "26.4"
+    stable: true
+    binaries:
+      linux/arm64:
+        name: cli_linux_arm64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_linux_arm64.tar.gz
+        rsa_sha256: VjEGfJsDu7LWrcVRx15s1sazLPbMLfB4CYrGUCGEsvVo+bhixA2A6CLTPa13MtGRLExd6mysoZX45Y119F3LRWStIkf4OORW4J7DwKdsN3xwQHKF3huIqXFQ8OldEaREUZ5f3EoF4HAN0cUNWUvPZUUU3upcYg2pHPwwtMLFriGT+YbzYW07oKUN7SmYnFD/3OhEJuuCpMITSqwuOSaTi9e0mzO7c8H4Gj9JZZUc78SgHiovOqNenVfHbsMYAgiMvYPCMVCvoMzIWngwWEyowTD2O693MiOwtsxHJja3AKCXWoJYyFx3w7B22h11D/IdqC7fODHd2xBkYQzl2+WJFw==
+      linux/x86:
+        name: cli_linux_i386.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_linux_i386.tar.gz
+        rsa_sha256: fKurhmz0XB1eF7En+M7Q6AhpY0XNxHfmU7CyRFn5XgegtWZdkItMsnPQI8pFBFqnMRymUrpiP4WTTtrdVGtIL9koEPi5x7TPqnqlqLwpeQpiiqAZ/mb2qV+eZf+Wcp3zvKqhw0v9oOq81N7pIn3N0pF10ASkDNOlz8GRBHi35WeCwS+OzPy+6xtqRaBm5TOC70owx5UVDNnygHbvAwNp+Wz+81YxTkl5ZNDZDCtAAvfWmnxqQ5TiAwCbXSRMxAP4RNEUmDFPg+VVUaRpmL0PzxtE2Zh83LZZrjAasHx88EBF3NMfLbXB28GMRWd89twrFtCFtiMXmvTUWPdkXRRg2g==
+      linux/x64:
+        name: cli_linux_x86_64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_linux_x86_64.tar.gz
+        rsa_sha256: fT6edVxh+cE7K+qPqTaiAeSFBFFaZwqX7/NjmY0Gp9+JMHH6gioZD8TB+rC0pdbFjao5GhBABDMaHoHV9DF6ACgU/t0o6RGYa/4wFMQ1EDQWJYSjLo7DLbG8khuCiS2t+AZMlidlhYNk45nWiXf6jeEyVTOXvAw8m9YPcCtmBNAQIJgSYdUKzJRRFBs3yzsvKCqa7/2pZcIuFUazZiWYPX73rK17Pxi4qdFU0nKCAld/LGbMSnvZAMsNbNBAXg6yWcGf0DY0yFhEzkxeEajn4BaFsml9drxZFxUCNo+QNdaU9mHZyNvHcV37b05Dq/JQlhl/dssUba2l8h4sxf3MOg==
+      darwin/arm64:
+        name: cli_macOS_arm64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_macOS_arm64.tar.gz
+        rsa_sha256: a8f43FK9tULfTX3rsx2vxOZcvnEOoqwg+Ml0pEHBjZSHc+paMpQQc074Qt+mxkpScZFQp/ntjq5QesYwon58Fmabl7II+WnfaYIfzM5FRYlhUxQ2s0kZ5cnAKY+TJs6TWXg8BOBBl98JZMOouMQeo5EbSVC1NK20M8/IJUIKTNvpGjNilJ+QEUvASm3roOUBDu3axxb+EV7UV5OYiCmcdyH3OreV1m0KH0+rN0TOVvmObo2+7Fb7RjsdpITFq39VklTW9SiXVxHP2SYHSz1V9X9/X3mFGdWVwa1rreElE2KXC8c0DrfcknuYFNMa7sHTWDn+AHWMYuSjcRzKwdyt2A==
+      darwin/x64:
+        name: cli_macOS_x86_64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_macOS_x86_64.tar.gz
+        rsa_sha256: KtCJSWOyRnJLD39k5Wz89+TNwi+hW7NMpuY1mwcWy2I73HgBSG9wHZzqfMiXqyfvl+9AmO34OUshze8o4isf3uKm3RgLIQkreDXBhmYV+mY8nwYnfYNySYzGeZKeNZ8UP8cqwj+4pJgnkPs8OizJM/oN5vjSrBUHT53Y++0h++yboOLWKt9tRGBvMx1xnX5JxfEnDILxmecU5tEyfs7ul0mbNJw/yHB8JB8UD5xj1G0K39OtRNUSkBNaR5EHq91Oi+0Ac5cvjPfao/+OENwa1qyI4n9BcqWUu91sPZ5vhKTfVIcVy0Yv+91n13Gio2jiqof02a0B9UOYWOr28o6gQg==
+      windows/arm64:
+        name: cli_windows_arm64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_windows_arm64.tar.gz
+        rsa_sha256: oduRd09KfXCGUkIve532dJpK/aK2xu3n8AfLXVi82PdCfl+/f/2deJp3ggn4O2FyFUMV23ohUwFN3RaDIoNhmcTzGW1h742ZgEVCl4N/J/TuGmiSEX7Pm+kWB5Jvycx4ru+RCT8gHIpzE3MchCvQan5ihBpZaVf+px5SL4er0CZWQsx7VAJ5poIEUW0t8QMaxowIcIO6RYWhm04shajP/4miLXO7+AduC5VVRdrZ2DWA0mTNfyD/fCkPqFfg+n33RkdhhbQWfwg+xT6MKnlyLi9Xg6oJYz5guF28bRinePzlKNCAEJiKBY6c92TzM4h5860UXFbQ8mP7nZRjlA/vnQ==
+      windows/x86:
+        name: cli_windows_i386.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_windows_i386.tar.gz
+        rsa_sha256: XjdHDEL9vFhY5GlLSNpU4wvJQzo3hpREoHdTlp9fr9VbUiu7vRi920soA+z5vhaE89Fu3IubVFkpkI7f3s/g0hKBspBvb4FC48hDBoc98UoD8d0tJtS9Pwz593J0Ploi5BHNXsqU5qwNb7egYam6av2QJtpTg2N0dmT8HR2LRlVDwHZX5fXwuUcBiKFWzNbPGct3VhYEa8VZDNF0fwGKuEfTgFP2LiZ8XRf22ZHYgEEyOK75wocHkm0/6shIWhm929StatC2zJSrlUGASUFLNA/LrMVogmV2dM3WlW8NtUEkBtT9Sh+aRfrB+2DnT46WZe4KnnfzNuHR8JQMyHXxCQ==
+      windows/x64:
+        name: cli_windows_x86_64.tar.gz
+        downloadUrl: https://github.com/debricked/cli/releases/download/v26.4.3/cli_windows_x86_64.tar.gz
+        rsa_sha256: mK0QcuVTX2YJozQMPP4m/MRPDE9kVHXc6ZeW91wz074/f/+sNzUDPxaErnb4H9EhOGk1FU6RZl52pnzZVStweXnLb0dQYicQPvJYskC2WkKDWtrDX5J0DHcz6YVl74BceahSvJoyVdHYgvdkMuCCkKRPC3SkqoBS60myCRu6u8rTtXwrTvu9ularYsDMBtLECCEjQB/5KRKAx1HymPO/C+dv1sAD1q0bmq3TpJz0L5DCfN2zjnUM4iR2fu4ez3f6NY3CBuuk4TK4trUVtut8WBZ20qlXmfE90BqkIoZAZ4i4r4ExZFOFjTaTOoGQ1XRk9Vt/Ly64tZPH4Ljj2Kz7nA==
+  - version: 26.4.2
+    aliases: []
     stable: true
     binaries:
       linux/arm64:
